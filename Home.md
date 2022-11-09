@@ -1,5 +1,5 @@
 Create a QtQuick application that will show system data to the user. The application should be for 
-the Ubuntu operating system.
+the Ubuntu operating system.<br/>
 Upon opening the application user shall be able to see the following system information:
 QtQuick application to show below system data automatically 
 • CPU load
