@@ -13,8 +13,10 @@ system data collection : <br/>
 
 1. CPU data : couldn't find QT API so used System "Top" command to capture CPU load (100-idle-waiting)<br/>
 2. for Total thread and process "ps" system command used <br/>
-3.memory information "/proc/meminfo"<br/>
-4.disk info using QT QStorageInfo<br/>
+3.memory information "/proc/meminfo" <br/>
+4.disk info using QT QStorageInfo <br/>
+
+
 
  
  
